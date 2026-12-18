@@ -1,0 +1,47 @@
+{
+  "name": "slim-workspace-mcp",
+  "version": "1.0.0",
+  "protocolVersion": "2024-11-05",
+  "description": "Zero-dependency token-slim MCP server generated from spec",
+  "tools": [
+    {
+      "name": "ping",
+      "description": "Check server liveness and return UTC timestamp.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "echo_slim",
+      "description": "Echo a compact text payload with byte length.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string",
+            "description": "Payload text to echo."
+          }
+        },
+        "required": ["text"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "kv_lookup",
+      "description": "Lookup a key from an in-memory slim dictionary.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string",
+            "description": "Lookup key name."
+          }
+        },
+        "required": ["key"],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

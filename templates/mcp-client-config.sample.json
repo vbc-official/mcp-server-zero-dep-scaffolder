@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "slim-workspace-mcp-node": {
+      "command": "node",
+      "args": ["scripts/demo_stdio_server.js"],
+      "env": {}
+    },
+    "slim-workspace-mcp-python": {
+      "command": "python3",
+      "args": ["out/slim-workspace-mcp/server.py"],
+      "env": {}
+    }
+  }
+}

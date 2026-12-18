@@ -1,0 +1,23 @@
+{
+  "name": "mcp-server-zero-dep-scaffolder",
+  "version": "1.0.0",
+  "description": "Zero-dependency JSON-RPC 2.0 stdio MCP server scaffolder & live conformance tester. | Bộ khởi tạo MCP server stdio JSON-RPC 2.0 không phụ thuộc & kiểm thử trực tiếp.",
+  "author": "VBC",
+  "license": "MIT",
+  "repository": "https://github.com/vbc-official/mcp-server-zero-dep-scaffolder",
+  "homepage": "https://github.com/vbc-official/mcp-server-zero-dep-scaffolder",
+  "icon": "assets/icon.svg",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "json-rpc",
+    "stdio",
+    "zero-dependency",
+    "scaffolder",
+    "conformance-testing",
+    "token-slim"
+  ],
+  "skills": [
+    "skills/mcp-server-zero-dep-scaffolder"
+  ]
+}
